@@ -1,6 +1,3 @@
-from email.policy import default
-from pyexpat import model
-from random import choices
 from django.contrib.auth.models import AbstractUser
 from django.db import models
 

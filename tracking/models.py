@@ -1,6 +1,4 @@
-from ipaddress import ip_address
 from django.db import models
-from django.db.models import indexes
 from campaigns.models import AdCreative
 
 # Create your models here.
@@ -36,5 +34,5 @@ class Click(models.Model):
         ]
     
     def __str__(self):
-        return f"Impression for {self.ad.title} at {self.created_at}"
+        return f"Click for {self.ad.title} at {self.created_at}"
 
